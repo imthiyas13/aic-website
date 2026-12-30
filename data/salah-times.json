@@ -1,5 +1,5 @@
 {
-  "_comment": "Aldershot Islamic Centre \u2014 using Camberley Mosque (M.A. Al-Kharafi Islamic Centre) 2026 annual timetable. Parsed from data/msj-2026-cal.pdf. Times in Europe/London local time (GMT/BST). Regenerate with: python tools/parse-camberley-pdf.py Isha overlaid from data/elm2026timetableonly.pdf via tools/update-isha-from-elm.py. 2027: PROVISIONAL - Fajr to Maghrib copied from Camberley 2026 by date (DST-corrected) until the Camberley 2027 calendar is published; Isha from data/elm2027timetableonly.pdf.",
+  "_comment": "Aldershot Islamic Centre \u2014 using Camberley Mosque (M.A. Al-Kharafi Islamic Centre) 2027 annual timetable. Parsed from data/msj-2027-cal.pdf. Times in Europe/London local time (GMT/BST). Regenerate with: python tools/parse-camberley-pdf.py 2027 Isha overlaid from data/elm2027timetableonly.pdf via tools/update-isha-from-elm.py 2027.",
   "2026-01-01": {
     "fajr": {
       "azan": "06:23",
@@ -9249,7 +9249,7 @@
   "2027-02-07": {
     "fajr": {
       "azan": "05:55",
-      "iqamah": "06:45"
+      "iqamah": "06:10"
     },
     "shuruq": "07:30",
     "zuhr": {
@@ -9272,7 +9272,7 @@
   "2027-02-08": {
     "fajr": {
       "azan": "05:54",
-      "iqamah": "06:45"
+      "iqamah": "06:09"
     },
     "shuruq": "07:29",
     "zuhr": {
@@ -9295,7 +9295,7 @@
   "2027-02-09": {
     "fajr": {
       "azan": "05:52",
-      "iqamah": "06:45"
+      "iqamah": "06:07"
     },
     "shuruq": "07:27",
     "zuhr": {
@@ -9318,7 +9318,7 @@
   "2027-02-10": {
     "fajr": {
       "azan": "05:51",
-      "iqamah": "06:45"
+      "iqamah": "06:06"
     },
     "shuruq": "07:25",
     "zuhr": {
@@ -9341,7 +9341,7 @@
   "2027-02-11": {
     "fajr": {
       "azan": "05:49",
-      "iqamah": "06:35"
+      "iqamah": "06:04"
     },
     "shuruq": "07:23",
     "zuhr": {
@@ -9364,7 +9364,7 @@
   "2027-02-12": {
     "fajr": {
       "azan": "05:48",
-      "iqamah": "06:35"
+      "iqamah": "06:03"
     },
     "shuruq": "07:23",
     "zuhr": {
@@ -9387,7 +9387,7 @@
   "2027-02-13": {
     "fajr": {
       "azan": "05:46",
-      "iqamah": "06:35"
+      "iqamah": "06:01"
     },
     "shuruq": "07:20",
     "zuhr": {
@@ -9410,7 +9410,7 @@
   "2027-02-14": {
     "fajr": {
       "azan": "05:44",
-      "iqamah": "06:35"
+      "iqamah": "05:59"
     },
     "shuruq": "07:18",
     "zuhr": {
@@ -9433,7 +9433,7 @@
   "2027-02-15": {
     "fajr": {
       "azan": "05:42",
-      "iqamah": "06:20"
+      "iqamah": "05:57"
     },
     "shuruq": "07:16",
     "zuhr": {
@@ -9456,7 +9456,7 @@
   "2027-02-16": {
     "fajr": {
       "azan": "05:41",
-      "iqamah": "06:20"
+      "iqamah": "05:56"
     },
     "shuruq": "07:14",
     "zuhr": {
@@ -9479,7 +9479,7 @@
   "2027-02-17": {
     "fajr": {
       "azan": "05:39",
-      "iqamah": "06:20"
+      "iqamah": "05:54"
     },
     "shuruq": "07:12",
     "zuhr": {
@@ -9502,7 +9502,7 @@
   "2027-02-18": {
     "fajr": {
       "azan": "05:37",
-      "iqamah": "06:20"
+      "iqamah": "05:52"
     },
     "shuruq": "07:10",
     "zuhr": {
@@ -9525,7 +9525,7 @@
   "2027-02-19": {
     "fajr": {
       "azan": "05:35",
-      "iqamah": "06:20"
+      "iqamah": "05:50"
     },
     "shuruq": "07:08",
     "zuhr": {
@@ -9548,7 +9548,7 @@
   "2027-02-20": {
     "fajr": {
       "azan": "05:33",
-      "iqamah": "06:20"
+      "iqamah": "05:48"
     },
     "shuruq": "07:06",
     "zuhr": {
@@ -9571,7 +9571,7 @@
   "2027-02-21": {
     "fajr": {
       "azan": "05:31",
-      "iqamah": "06:20"
+      "iqamah": "05:46"
     },
     "shuruq": "07:04",
     "zuhr": {
@@ -9594,7 +9594,7 @@
   "2027-02-22": {
     "fajr": {
       "azan": "05:29",
-      "iqamah": "06:10"
+      "iqamah": "05:44"
     },
     "shuruq": "07:02",
     "zuhr": {
@@ -9617,7 +9617,7 @@
   "2027-02-23": {
     "fajr": {
       "azan": "05:28",
-      "iqamah": "06:10"
+      "iqamah": "05:43"
     },
     "shuruq": "07:00",
     "zuhr": {
@@ -9640,7 +9640,7 @@
   "2027-02-24": {
     "fajr": {
       "azan": "05:27",
-      "iqamah": "06:10"
+      "iqamah": "05:42"
     },
     "shuruq": "06:58",
     "zuhr": {
@@ -9663,7 +9663,7 @@
   "2027-02-25": {
     "fajr": {
       "azan": "05:24",
-      "iqamah": "06:10"
+      "iqamah": "05:39"
     },
     "shuruq": "06:56",
     "zuhr": {
@@ -9686,7 +9686,7 @@
   "2027-02-26": {
     "fajr": {
       "azan": "05:22",
-      "iqamah": "06:10"
+      "iqamah": "05:37"
     },
     "shuruq": "06:54",
     "zuhr": {
@@ -9709,7 +9709,7 @@
   "2027-02-27": {
     "fajr": {
       "azan": "05:19",
-      "iqamah": "06:10"
+      "iqamah": "05:34"
     },
     "shuruq": "06:54",
     "zuhr": {
@@ -9732,7 +9732,7 @@
   "2027-02-28": {
     "fajr": {
       "azan": "05:17",
-      "iqamah": "06:10"
+      "iqamah": "05:32"
     },
     "shuruq": "06:49",
     "zuhr": {
@@ -9755,7 +9755,7 @@
   "2027-03-01": {
     "fajr": {
       "azan": "05:15",
-      "iqamah": "05:55"
+      "iqamah": "05:30"
     },
     "shuruq": "06:47",
     "zuhr": {
@@ -9778,7 +9778,7 @@
   "2027-03-02": {
     "fajr": {
       "azan": "05:13",
-      "iqamah": "05:55"
+      "iqamah": "05:28"
     },
     "shuruq": "06:45",
     "zuhr": {
@@ -9801,7 +9801,7 @@
   "2027-03-03": {
     "fajr": {
       "azan": "05:11",
-      "iqamah": "05:55"
+      "iqamah": "05:26"
     },
     "shuruq": "06:43",
     "zuhr": {
@@ -9824,7 +9824,7 @@
   "2027-03-04": {
     "fajr": {
       "azan": "05:08",
-      "iqamah": "05:55"
+      "iqamah": "05:23"
     },
     "shuruq": "06:41",
     "zuhr": {
@@ -9847,7 +9847,7 @@
   "2027-03-05": {
     "fajr": {
       "azan": "05:06",
-      "iqamah": "05:55"
+      "iqamah": "05:21"
     },
     "shuruq": "06:39",
     "zuhr": {
@@ -9870,7 +9870,7 @@
   "2027-03-06": {
     "fajr": {
       "azan": "05:04",
-      "iqamah": "05:45"
+      "iqamah": "05:19"
     },
     "shuruq": "06:36",
     "zuhr": {
@@ -9893,7 +9893,7 @@
   "2027-03-07": {
     "fajr": {
       "azan": "05:03",
-      "iqamah": "05:45"
+      "iqamah": "05:18"
     },
     "shuruq": "06:34",
     "zuhr": {
@@ -9916,7 +9916,7 @@
   "2027-03-08": {
     "fajr": {
       "azan": "05:00",
-      "iqamah": "05:45"
+      "iqamah": "05:15"
     },
     "shuruq": "06:32",
     "zuhr": {
@@ -9939,7 +9939,7 @@
   "2027-03-09": {
     "fajr": {
       "azan": "04:57",
-      "iqamah": "05:45"
+      "iqamah": "05:12"
     },
     "shuruq": "06:30",
     "zuhr": {
@@ -9962,7 +9962,7 @@
   "2027-03-10": {
     "fajr": {
       "azan": "04:55",
-      "iqamah": "05:35"
+      "iqamah": "05:10"
     },
     "shuruq": "06:28",
     "zuhr": {
@@ -10376,16 +10376,16 @@
   "2027-03-28": {
     "fajr": {
       "azan": "05:11",
-      "iqamah": "06:15"
+      "iqamah": "05:40"
     },
     "shuruq": "06:47",
     "zuhr": {
       "azan": "13:09",
-      "iqamah": "14:00"
+      "iqamah": "13:30"
     },
     "asr": {
       "azan": "17:30",
-      "iqamah": "17:45"
+      "iqamah": "18:00"
     },
     "maghrib": {
       "azan": "19:30",
@@ -15234,7 +15234,7 @@
     "shuruq": "07:43",
     "zuhr": {
       "azan": "12:48",
-      "iqamah": "14:00"
+      "iqamah": "13:30"
     },
     "asr": {
       "azan": "15:59",
@@ -15257,7 +15257,7 @@
     "shuruq": "07:45",
     "zuhr": {
       "azan": "12:47",
-      "iqamah": "14:00"
+      "iqamah": "13:30"
     },
     "asr": {
       "azan": "15:57",
@@ -15280,7 +15280,7 @@
     "shuruq": "07:47",
     "zuhr": {
       "azan": "12:47",
-      "iqamah": "14:00"
+      "iqamah": "13:30"
     },
     "asr": {
       "azan": "15:56",
@@ -15303,7 +15303,7 @@
     "shuruq": "07:49",
     "zuhr": {
       "azan": "12:47",
-      "iqamah": "14:00"
+      "iqamah": "13:30"
     },
     "asr": {
       "azan": "15:54",
@@ -15326,7 +15326,7 @@
     "shuruq": "07:50",
     "zuhr": {
       "azan": "12:47",
-      "iqamah": "14:00"
+      "iqamah": "13:30"
     },
     "asr": {
       "azan": "15:52",
@@ -15349,7 +15349,7 @@
     "shuruq": "07:52",
     "zuhr": {
       "azan": "12:47",
-      "iqamah": "14:00"
+      "iqamah": "13:30"
     },
     "asr": {
       "azan": "15:49",
@@ -15376,7 +15376,7 @@
     },
     "asr": {
       "azan": "14:49",
-      "iqamah": "15:30"
+      "iqamah": "15:00"
     },
     "maghrib": {
       "azan": "16:38",
